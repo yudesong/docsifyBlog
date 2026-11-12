@@ -49,6 +49,8 @@
     * [Android Event Input System](/android/framework/android-event-input-system.md)
     * [Binder深入理解——以MediaService为例](/android/framework/binder1-mediaservice.md)
     * [Binder深入理解——罗老师系列](/android/framework/binder2.md)
+    * [Binder 原理问答](/android/framework/binder-principle.md)
+    * [Binder 源码分析](/android/framework/binder-source-analysis.md)
     * [Bitmap的缓存与加载](/android/framework/bitmap-cache-and-loading.md)
     * [Android中的Drawable资源](/android/framework/Drawable.md)
     * [IPC机制](/android/framework/ipc-mechanism.md)
@@ -58,5 +60,12 @@
     * [View的事件体系](/android/framework/view-event-system.md)
     * [Window与WindowManager](/android/framework/window-and-windowmanager.md)
     * [四大组件启动过程](/android/framework/four-components-startup-process.md)
+  * <strong>混合开发与动态化</strong>
+    * [Hippy 原理剖析](/android/hybrid/hippy-principle.md)
+    * [VasSonic 原理剖析](/android/hybrid/vassonic-principle.md)
+  * <strong>面试复习</strong>
+    * [Android 部分复习（上）](/android/interview/android-review-part1.md)
+    * [Android 部分复习（下）](/android/interview/android-review-part2.md)
+    * [家东 Android 复习笔记](/android/interview/jiadong-android-interview.md)
   * <strong>杂记</strong>
     * [Android 音频焦点处理](/android/other/android-audio-focus-handling.md)

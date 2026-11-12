@@ -32,6 +32,66 @@
 <h3>最新文章</h3>
 
 <div class="home-cards">
+  <a class="home-card" href="#/android/interview/android-review-part1.md">
+    <span class="home-card-tag tag-android">Android</span>
+    <span class="home-card-title">Android 部分复习（上）</span>
+    <span class="home-card-desc">系统启动流程、Activity、Window 创建与应用层原理。</span>
+  </a>
+  <a class="home-card" href="#/android/interview/android-review-part2.md">
+    <span class="home-card-tag tag-android">Android</span>
+    <span class="home-card-title">Android 部分复习（下）</span>
+    <span class="home-card-desc">消息机制、RecyclerView 缓存、性能优化与框架源码。</span>
+  </a>
+  <a class="home-card" href="#/android/interview/jiadong-android-interview.md">
+    <span class="home-card-tag tag-android">Android</span>
+    <span class="home-card-title">家东 Android 复习笔记</span>
+    <span class="home-card-desc">22 个主题串联的面试知识点，从 IO 到框架源码。</span>
+  </a>
+  <a class="home-card" href="#/android/framework/binder-principle.md">
+    <span class="home-card-tag tag-android">Android</span>
+    <span class="home-card-title">Binder 原理问答</span>
+    <span class="home-card-desc">进程、启动流程与 Binder 通信的常见疑问梳理。</span>
+  </a>
+  <a class="home-card" href="#/android/framework/binder-source-analysis.md">
+    <span class="home-card-tag tag-android">Android</span>
+    <span class="home-card-title">Binder 源码分析</span>
+    <span class="home-card-desc">从 Binder 驱动源码追踪一次跨进程调用的完整路径。</span>
+  </a>
+  <a class="home-card" href="#/android/hybrid/hippy-principle.md">
+    <span class="home-card-tag tag-android">Android</span>
+    <span class="home-card-title">Hippy 原理剖析</span>
+    <span class="home-card-desc">精简版浏览器的跨端框架 Hippy 架构与集成方式。</span>
+  </a>
+  <a class="home-card" href="#/android/hybrid/vassonic-principle.md">
+    <span class="home-card-tag tag-android">Android</span>
+    <span class="home-card-title">VasSonic 原理剖析</span>
+    <span class="home-card-desc">WebView 拦截、离线包与 SSR 直出的秒开方案。</span>
+  </a>
+  <a class="home-card" href="#/programming/java/java-coding-conventions.md">
+    <span class="home-card-tag tag-java">Java</span>
+    <span class="home-card-title">Java 编码规范</span>
+    <span class="home-card-desc">源文件、格式、命名与异常处理的团队约定。</span>
+  </a>
+  <a class="home-card" href="#/programming/java/java-basics-review.md">
+    <span class="home-card-tag tag-java">Java</span>
+    <span class="home-card-title">Java 基础部分复习</span>
+    <span class="home-card-desc">从基础语法到 JDK 源码的体系化复习。</span>
+  </a>
+  <a class="home-card" href="#/leetcode/algorithm-and-data-structure-review.md">
+    <span class="home-card-tag tag-algorithm">Algorithm</span>
+    <span class="home-card-title">算法与数据结构复习</span>
+    <span class="home-card-desc">数组、字符串、栈队列、链表、树与排序查找。</span>
+  </a>
+  <a class="home-card" href="#/devops/git-principles.md">
+    <span class="home-card-tag tag-devops">DevOps</span>
+    <span class="home-card-title">Git 原理剖析</span>
+    <span class="home-card-desc">分区与对象模型、撤销合并、分支流程与常用命令。</span>
+  </a>
+  <a class="home-card" href="#/network/computer-network-architecture.md">
+    <span class="home-card-tag tag-network">Network</span>
+    <span class="home-card-title">计算机网络体系结构</span>
+    <span class="home-card-desc">从 TCP/IP 到 HTTP、HTTPS 与网络协议，附 Linux 内核要点。</span>
+  </a>
   <a class="home-card" href="#/ios/swift-basics.md">
     <span class="home-card-tag tag-ios">iOS</span>
     <span class="home-card-title">Swift 语言基础与进阶</span>
@@ -94,6 +154,7 @@
   <a href="#/leetcode/index.md"><strong>LeetCode</strong><span>算法题解与剑指 Offer</span></a>
   <a href="#/website/docsify-site-building-guide.md"><strong>Web</strong><span>Docsify 建站与自动化部署</span></a>
   <a href="#/devops/docker-tutorial.md"><strong>DevOps</strong><span>Docker 容器化与运维实践</span></a>
+  <a href="#/network/computer-network-architecture.md"><strong>Network</strong><span>计算机网络体系结构与协议</span></a>
 </div>
 
 <p class="home-backtop"><a href="#/" data-home-scroll="top">↑ 返回顶部</a></p>

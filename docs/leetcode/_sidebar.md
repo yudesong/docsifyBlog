@@ -1,6 +1,7 @@
 ﻿<!-- Split sidebar. -->
 
 * <strong>LeetCode</strong>
+  * [算法与数据结构复习](/leetcode/algorithm-and-data-structure-review.md)
   * [Array](/leetcode/array.md)
   * [数据结构、算法和数据操作](/leetcode/code_interviews_1.md)
   * [高质量的代码](/leetcode/code_interviews_3.md)
