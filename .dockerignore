@@ -1,0 +1,9 @@
+.git
+.gitignore
+.trae-html-share-packages
+**/.DS_Store
+README.md
+Dockerfile
+.dockerignore
+# 私钥不进构建上下文
+ssl

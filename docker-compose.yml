@@ -1,0 +1,12 @@
+services:
+  blog:
+    build: .
+    image: ydsblog:latest
+    container_name: ydsblog
+    restart: unless-stopped
+    ports:
+      - "80:80"
+      - "443:443"
+    volumes:
+      # 复用宿主机现有证书目录（与原 nginx 配置一致），证书续期后无需再复制
+      - /ssl:/ssl:ro
